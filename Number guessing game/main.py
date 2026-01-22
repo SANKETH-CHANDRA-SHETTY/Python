@@ -13,7 +13,8 @@ except ValueError:
     print("Please enter an Integer")
 
 numToGuess=random.randrange(lowerBound,upperBound+1)
-maxAttempts=math.log(numToGuess,2)
+rangeSize=upperBound-lowerBound
+maxAttempts=math.log(rangeSize,2)
 
 if(int(maxAttempts)<maxAttempts):
     maxAttempts=int(maxAttempts)+1
