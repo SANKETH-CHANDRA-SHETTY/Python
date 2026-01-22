@@ -36,7 +36,8 @@ while maxAttempts > 0:
     elif numberGuessed < numToGuess:
         print("Try Again! You guessed too low.")
 
-    maxAttempts-=1
+    maxAttempts -= 1
+    print(f"Attempts left: {maxAttempts}")
 
 if GuessStatus==False:
     print("Better Luck Next Time!")
